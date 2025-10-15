@@ -63,7 +63,7 @@ In your pairs, your task is to **add** the following **traversal methods to** th
 
 <i>**A Sample Implementation for the BST (without the traversal) is provided**</i>
 
-<i>**Remember to add your docstrings**</i>
+<i>**Remember to add your docstrings and appropriate function annotations**</i>
 
 ## Application
 There are several uses for Binary Search Trees, such as:

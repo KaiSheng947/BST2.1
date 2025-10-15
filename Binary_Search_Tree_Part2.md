@@ -61,6 +61,22 @@ In your pairs, your task is to **add** the following **traversal methods to** th
 1. How would you call the above traversal method in each instance?
 2. What would you pass as the node value?
 
-<i>**A Sample Implementation for the BST (without the traversal) is provided below **</i>
+<i>**A Sample Implementation for the BST (without the traversal) is provided**</i>
 
 <i>**Remember to add your docstrings**</i>
+
+## Application
+There are several uses for Binary Search Trees, such as:
+
+- Sorting (In-Order Traversal)
+- Network Router's Routing Tables
+- Decision Trees
+- Huffman Coding Algorithm
+- Searching Algorithm
+- Managing Virtual Memory Areas (VMAs)
+- Evaluating Arithmetic Expressions
+- Manipulate hierarchical data
+etc...
+
+## Conclusion
+Binary Search Trees may appear a little confusing at first but the only way to get the hang of it is to keep practicing. That’s it for this tutorial. Happy Pythoning!

@@ -11,7 +11,7 @@ class BinarySearchTree:
         # Initially, the BST is empty (no root node)
         self.root = None
         
-    def is_empty(self):
+    def is_empty(self) -> bool:
         """Returns True if the BST is empty, otherwise False"""
         return self.root is None
     
